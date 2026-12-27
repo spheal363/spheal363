@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="690" height="358" viewBox="0 0 690 358" role="img" aria-label="775 contributions since 2022. 134 active days, longest streak 7 days, busiest month Nov 2025.">
-<title>775 contributions since 2022. 134 active days, longest streak 7 days, busiest month Nov 2025.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="358" viewBox="0 0 690 358" role="img" aria-label="768 contributions since 2022. 131 active days, longest streak 7 days, busiest month Nov 2025.">
+<title>768 contributions since 2022. 131 active days, longest streak 7 days, busiest month Nov 2025.</title>
 <style>
 text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#ffffff}
 .big{font-size:50px;font-weight:700;letter-spacing:-1px}
@@ -16,9 +16,9 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 </style>
 <defs><radialGradient id="halo"><stop offset="0" stop-color="#4fa3e6" stop-opacity=".55"/><stop offset="1" stop-color="#4fa3e6" stop-opacity="0"/></radialGradient></defs>
 <rect x=".5" y=".5" width="689" height="357" rx="6" fill="#05070b" stroke="#1c222d"/>
-<text x="26" y="70" class="big">775</text>
+<text x="26" y="70" class="big">768</text>
 <text x="28" y="94" class="l sub">contributions since 2022</text>
-<text x="346" y="60" class="v">134</text><text x="346" y="80" class="s sub">active days</text>
+<text x="346" y="60" class="v">131</text><text x="346" y="80" class="s sub">active days</text>
 <text x="446" y="60" class="v">7 days</text><text x="446" y="80" class="s sub">longest streak</text>
 <text x="562" y="60" class="v">Nov 2025</text><text x="562" y="80" class="s sub">busiest month</text>
 <text x="28" y="137" class="s faint">Mon</text>
@@ -44,7 +44,7 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="279.4" cy="245.3" r="12.9" fill="url(#halo)"/>
 <circle cx="280" cy="267.9" r="11.8" fill="url(#halo)"/>
 <circle cx="283.2" cy="249.8" r="10.7" fill="url(#halo)"/>
-<circle cx="289.1" cy="185.8" r="17.1" fill="url(#halo)"/>
+<circle cx="289.1" cy="185.8" r="17.1" fill="url(#halo)" class="tw" style="animation-delay:-1.3s"/>
 <circle cx="293.9" cy="227.9" r="9.4" fill="url(#halo)"/>
 <circle cx="296.6" cy="174.7" r="12.4" fill="url(#halo)"/>
 <circle cx="297.1" cy="204.3" r="12.4" fill="url(#halo)"/>
@@ -76,9 +76,9 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="487.2" cy="131.6" r="9.4" fill="url(#halo)"/>
 <circle cx="489.4" cy="220.9" r="20.2" fill="url(#halo)" class="tw" style="animation-delay:-4.6s"/>
 <circle cx="508.7" cy="235.2" r="11.3" fill="url(#halo)"/>
-<circle cx="603.2" cy="269" r="15.6" fill="url(#halo)"/>
-<circle cx="603.8" cy="140.1" r="17.5" fill="url(#halo)" class="tw" style="animation-delay:-1.6s"/>
-<circle cx="604.3" cy="162.4" r="18.2" fill="url(#halo)" class="tw" style="animation-delay:-3.3s"/>
+<circle cx="603.2" cy="269" r="15.1" fill="url(#halo)"/>
+<circle cx="603.8" cy="140.1" r="16.7" fill="url(#halo)"/>
+<circle cx="604.3" cy="162.4" r="17.8" fill="url(#halo)" class="tw" style="animation-delay:-3.3s"/>
 <circle cx="604.8" cy="173.2" r="8" fill="url(#halo)"/>
 <circle cx="130.1" cy="141.1" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="132.3" cy="216.7" r="1.1" fill="#cfe4f7" opacity="0.7"/>
@@ -90,7 +90,6 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="217.7" cy="181.2" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="218.2" cy="200.9" r="1.8" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="221.4" cy="182.5" r="1.1" fill="#cfe4f7" opacity="0.7"/>
-<circle cx="222.5" cy="218.4" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="224.7" cy="146.8" r="2.1" fill="#cfe4f7" opacity="0.9"/>
 <circle cx="226.8" cy="240.1" r="1.8" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="228.9" cy="184.5" r="1.1" fill="#cfe4f7" opacity="0.7"/>
@@ -98,7 +97,6 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="230.6" cy="248.1" r="3" fill="#fff" opacity="1"/>
 <circle cx="231.1" cy="257.7" r="1.5" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="231.6" cy="130.1" r="1.5" fill="#cfe4f7" opacity="0.8"/>
-<circle cx="232.7" cy="176.1" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="233.8" cy="223.4" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="235.9" cy="147.3" r="1.5" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="239.2" cy="134.1" r="3.5" fill="#fff" opacity="1"/>
@@ -107,7 +105,6 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="255.8" cy="205.8" r="1.5" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="256.9" cy="251.4" r="5.1" fill="#fff" opacity="1"/>
 <circle cx="259" cy="169.3" r="3.5" fill="#fff" opacity="1"/>
-<circle cx="260.1" cy="229.4" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="262.2" cy="160.5" r="2.3" fill="#fff" opacity="1"/>
 <circle cx="263.3" cy="203.3" r="1.5" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="264.4" cy="235.8" r="2.1" fill="#cfe4f7" opacity="0.9"/>
@@ -202,9 +199,9 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <circle cx="508.7" cy="235.2" r="3.3" fill="#fff" opacity="1"/>
 <circle cx="509.8" cy="137.3" r="1.5" fill="#cfe4f7" opacity="0.8"/>
 <circle cx="602.7" cy="238" r="1.5" fill="#cfe4f7" opacity="0.8"/>
-<circle cx="603.2" cy="269" r="4.6" fill="#fff" opacity="1"/>
-<circle cx="603.8" cy="140.1" r="5.1" fill="#fff" opacity="1"/>
-<circle cx="604.3" cy="162.4" r="5.4" fill="#fff" opacity="1"/>
+<circle cx="603.2" cy="269" r="4.5" fill="#fff" opacity="1"/>
+<circle cx="603.8" cy="140.1" r="4.9" fill="#fff" opacity="1"/>
+<circle cx="604.3" cy="162.4" r="5.3" fill="#fff" opacity="1"/>
 <circle cx="604.8" cy="173.2" r="2.3" fill="#fff" opacity="1"/>
 <circle cx="654.8" cy="225.5" r="1.1" fill="#cfe4f7" opacity="0.7"/>
 <circle cx="655.3" cy="235.4" r="2.1" fill="#cfe4f7" opacity="0.9"/>
