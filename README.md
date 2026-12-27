@@ -14,6 +14,14 @@
 
 ![](https://skillicons.dev/icons?i=unity,aws,linux,raspberrypi)
 
+<!-- 4. AIの累計トークン。絵は ai-tokens ブランチにあり、PCから1日1回入れ替わる -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-dark-wide.svg">
+  <img alt="AI tokens on record since September 2026, stacked by model as a running total" src="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-light-wide.svg">
+</picture>
+
 <!--
 This repository is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
