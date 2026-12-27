@@ -16,6 +16,12 @@
 
 ![](https://skillicons.dev/icons?i=unity,aws,linux,raspberrypi)
 
+<!-- 4. 活動の記録。.github/profile-card が1日1回描き直す -->
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-phone.svg">
+  <img src="assets/stats.svg" width="100%" alt="GitHub contributions drawn as a star map, one star per active day">
+</picture>
+
 <!--
 This repository is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
