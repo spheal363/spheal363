@@ -7,7 +7,7 @@
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG8zdzFnODB4N29scjdmdDIzZGJhbHVmd3lwaWJnMGI2NXNja3g1NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/FkZtJSPEYD565cvYOZ/giphy.gif" width="100">
 </div>
 
-![Hi There, I'm spheal363 / Software Engineer](assets/profile-header.gif)
+<p align="center"><img src="assets/profile-header.gif" alt="Hi There, I'm spheal363 / Software Engineer" width="420"></p>
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHM1cGlwajQ0ZXBsaW5jemI3dnYzdW9qcDQyNHQ3bzBuN2oxMmxzMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/qYfvGbHjTUMNUbHncn/giphy.gif" width="70">
 
