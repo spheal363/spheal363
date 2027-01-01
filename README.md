@@ -15,12 +15,16 @@
 ![](https://skillicons.dev/icons?i=unity,aws,linux,raspberrypi)
 
 <!-- ai-tokens:start (PCから1日1回、ここを書き換えます。やめるときは、この目印ごと消してください) -->
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-dark-wide.svg">
-  <img alt="AI tokens on record since September 2026, stacked by model as a running total" src="https://raw.githubusercontent.com/spheal363/spheal363/ai-tokens/strata-light-wide.svg">
-</picture>
+<h1>2,591,925,494</h1>
+<p><b>AI tokens since Nov&nbsp;30,&nbsp;2026</b><br><sub>Nov&nbsp;30,&nbsp;2026 to Jan&nbsp;1,&nbsp;2027. Running total by model on days with use. Cache reads included.</sub></p>
+<picture><source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-dark-phone.svg"><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-light-phone.svg"><source media="(max-width: 1150px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-dark-tablet.svg"><source media="(max-width: 1150px)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-light-tablet.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-dark-wide.svg"><img align="left" alt="Running total of AI tokens, stacked by model" src="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/year-light-wide.svg"></picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-opus-5-6-dark.svg"><img alt="" width="14" height="14" src="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-opus-5-6-light.svg"></picture> Opus 5.6<br><sup>2,327,827,873</sup><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-others-dark.svg"><img alt="" width="14" height="14" src="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-others-light.svg"></picture> Others<br><sup>6,423,148</sup><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-opus-5-5-dark.svg"><img alt="" width="14" height="14" src="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-opus-5-5-light.svg"></picture> Opus 5.5<br><sup>133,862,980</sup><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-gpt-codex-dark.svg"><img alt="" width="14" height="14" src="https://raw.githubusercontent.com/spheal363/spheal363/aca97b737ed15d77aa6618d6ca42f93a36495d8b/chip-gpt-codex-light.svg"></picture> GPT (Codex)<br><sup>123,811,493</sup>
+</p>
+<br clear="all">
 <!-- ai-tokens:end -->
 
 <!--
